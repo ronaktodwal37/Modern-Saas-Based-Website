@@ -7,8 +7,8 @@ export const features = [
     // icon: "CheckSquare"
   },
   {
-    id: "automation",
-    title: "Workflow Automation",
+    // id: "automation",
+    // title: "Workflow Automation",
     description: "Create rules that run automatically, saving time on repetitive work.",
     icon: "Zap"
   },
