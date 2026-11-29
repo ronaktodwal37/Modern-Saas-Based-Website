@@ -31,7 +31,7 @@ export const features = [
     // icon: "Layers"
   },
   {
-    id: "notifications",
+    // id: "notifications",
     title: "Smart Notifications",
     description: "Reminders, deadline alerts, activity feeds delivered when it matters.",
     icon: "Bell"
