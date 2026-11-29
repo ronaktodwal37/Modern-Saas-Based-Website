@@ -19,8 +19,8 @@ export const features = [
     icon: "Users"
   },
   {
-    // id: "analytics",
-    // title: "Performance Analytics",
+    id: "analytics",
+    title: "Performance Analytics",
     // description: "Visual dashboards show productivity, task completion, and bottlenecks.",
     // icon: "BarChart2"
   },
