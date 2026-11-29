@@ -1,4 +1,4 @@
-// src/data/features.js
+src/data/features.js
 export const features = [
   {
     // id: "smart-tasks",
