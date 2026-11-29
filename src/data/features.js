@@ -21,8 +21,8 @@ export const features = [
   {
     id: "analytics",
     title: "Performance Analytics",
-    // description: "Visual dashboards show productivity, task completion, and bottlenecks.",
-    // icon: "BarChart2"
+    description: "Visual dashboards show productivity, task completion, and bottlenecks.",
+    icon: "BarChart2"
   },
   {
     // id: "project-management",
