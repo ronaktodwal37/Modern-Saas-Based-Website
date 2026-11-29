@@ -3,7 +3,7 @@ export const pricingPlans = [
   {
     id: "starter",
     name: "Starter",
-    // priceMonthly: "0",
+    priceMonthly: "0",
     priceYearly: "0",
     features: [
       // "Basic Task Management",
