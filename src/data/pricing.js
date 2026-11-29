@@ -10,7 +10,7 @@ export const pricingPlans = [
       "Up to 3 Projects",
       "Essential Analytics",
       "Community Support",
-      // "Basic Collaboration"
+      "Basic Collaboration"
     ],
     badge: null,
     cta: "Start Free Trial",
