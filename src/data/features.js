@@ -14,9 +14,9 @@ export const features = [
   },
   {
     // id: "collaboration",
-    title: "Team Collaboration",
+    // title: "Team Collaboration",
     // description: "Comment, @‑mention, real‑time updates – keep everybody in sync.",
-    icon: "Users"
+    // icon: "Users"
   },
   {
     id: "analytics",
