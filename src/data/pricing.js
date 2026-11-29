@@ -6,7 +6,7 @@ export const pricingPlans = [
     priceMonthly: "0",
     priceYearly: "0",
     features: [
-      // "Basic Task Management",
+      "Basic Task Management",
       // "Up to 3 Projects",
       // "Essential Analytics",
       // "Community Support",
