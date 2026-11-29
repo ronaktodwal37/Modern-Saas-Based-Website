@@ -26,7 +26,7 @@ export const features = [
   },
   {
     // id: "project-management",
-    title: "Project Management",
+    // title: "Project Management",
     description: "Kanban boards, timelines, workload views for every team member.",
     icon: "Layers"
   },
