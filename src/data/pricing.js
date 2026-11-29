@@ -1,4 +1,4 @@
-// src/data/pricing.js
+src/data/pricing.js
 export const pricingPlans = [
   {
     id: "starter",
