@@ -13,8 +13,8 @@ export const features = [
     icon: "Zap"
   },
   {
-    // id: "collaboration",
-    // title: "Team Collaboration",
+    id: "collaboration",
+    title: "Team Collaboration",
     // description: "Comment, @‑mention, real‑time updates – keep everybody in sync.",
     // icon: "Users"
   },
