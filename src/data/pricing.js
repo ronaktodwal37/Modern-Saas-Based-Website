@@ -2,7 +2,7 @@
 export const pricingPlans = [
   {
     // id: "starter",
-    name: "Starter",
+    // name: "Starter",
     priceMonthly: "0",
     priceYearly: "0",
     features: [
