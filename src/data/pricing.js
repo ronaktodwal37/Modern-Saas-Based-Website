@@ -9,7 +9,7 @@ export const pricingPlans = [
       // "Basic Task Management",
       // "Up to 3 Projects",
       // "Essential Analytics",
-      "Community Support",
+      // "Community Support",
       "Basic Collaboration"
     ],
     badge: null,
