@@ -13,7 +13,7 @@ export const pricingPlans = [
       // "Basic Collaboration"
     ],
     badge: null,
-    cta: "Start Free Trial",
+    // cta: "Start Free Trial",
     link: "/contact"
   },
   {
