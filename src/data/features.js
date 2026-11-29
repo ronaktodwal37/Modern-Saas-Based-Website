@@ -25,7 +25,7 @@ export const features = [
     icon: "BarChart2"
   },
   {
-    id: "project-management",
+    // id: "project-management",
     title: "Project Management",
     description: "Kanban boards, timelines, workload views for every team member.",
     icon: "Layers"
