@@ -2,7 +2,7 @@
 export const features = [
   {
     // id: "smart-tasks",
-    title: "Smart Tasks",
+    // title: "Smart Tasks",
     // description: "Organise work, set priorities, track progress – all in one place.",
     // icon: "CheckSquare"
   },
