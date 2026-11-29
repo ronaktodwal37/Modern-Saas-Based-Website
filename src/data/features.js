@@ -8,8 +8,8 @@ export const features = [
   },
   {
     id: "automation",
-    // title: "Workflow Automation",
-    // description: "Create rules that run automatically, saving time on repetitive work.",
+    title: "Workflow Automation",
+    description: "Create rules that run automatically, saving time on repetitive work.",
     icon: "Zap"
   },
   {
