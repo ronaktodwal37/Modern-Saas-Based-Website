@@ -12,12 +12,12 @@ export const features = [
   //   description: "Create rules that run automatically, saving time on repetitive work.",
   //   icon: "Zap"
   // },
-  {
-    id: "collaboration",
-    title: "Team Collaboration",
-    description: "Comment, @‑mention, real‑time updates – keep everybody in sync.",
-    icon: "Users"
-  },
+  // {
+  //   id: "collaboration",
+  //   title: "Team Collaboration",
+  //   description: "Comment, @‑mention, real‑time updates – keep everybody in sync.",
+  //   icon: "Users"
+  // },
   {
     id: "analytics",
     title: "Performance Analytics",
