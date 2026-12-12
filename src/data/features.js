@@ -6,12 +6,12 @@ export const features = [
   //   description: "Organise work, set priorities, track progress – all in one place.",
   //   icon: "CheckSquare"
   // },
-  {
-    id: "automation",
-    title: "Workflow Automation",
-    description: "Create rules that run automatically, saving time on repetitive work.",
-    icon: "Zap"
-  },
+  // {
+  //   id: "automation",
+  //   title: "Workflow Automation",
+  //   description: "Create rules that run automatically, saving time on repetitive work.",
+  //   icon: "Zap"
+  // },
   {
     id: "collaboration",
     title: "Team Collaboration",
