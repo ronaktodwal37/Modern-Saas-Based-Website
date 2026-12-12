@@ -24,12 +24,12 @@ export const features = [
     description: "Visual dashboards show productivity, task completion, and bottlenecks.",
     icon: "BarChart2"
   },
-  {
-    id: "project-management",
-    title: "Project Management",
-    description: "Kanban boards, timelines, workload views for every team member.",
-    icon: "Layers"
-  },
+  // {
+  //   id: "project-management",
+  //   title: "Project Management",
+  //   description: "Kanban boards, timelines, workload views for every team member.",
+  //   icon: "Layers"
+  // },
   {
     id: "notifications",
     title: "Smart Notifications",
