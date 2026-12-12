@@ -1,11 +1,11 @@
 src/data/features.js
 export const features = [
-  {
-    id: "smart-tasks",
-    title: "Smart Tasks",
-    description: "Organise work, set priorities, track progress – all in one place.",
-    icon: "CheckSquare"
-  },
+  // {
+  //   id: "smart-tasks",
+  //   title: "Smart Tasks",
+  //   description: "Organise work, set priorities, track progress – all in one place.",
+  //   icon: "CheckSquare"
+  // },
   {
     id: "automation",
     title: "Workflow Automation",
