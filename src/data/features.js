@@ -30,10 +30,10 @@ export const features = [
   //   description: "Kanban boards, timelines, workload views for every team member.",
   //   icon: "Layers"
   // },
-  {
-    id: "notifications",
-    title: "Smart Notifications",
-    description: "Reminders, deadline alerts, activity feeds delivered when it matters.",
-    icon: "Bell"
-  }
+  // {
+  //   id: "notifications",
+  //   title: "Smart Notifications",
+  //   description: "Reminders, deadline alerts, activity feeds delivered when it matters.",
+  //   icon: "Bell"
+  // }
 ];
